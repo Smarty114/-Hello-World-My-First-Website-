@@ -1,0 +1,36 @@
+.h1{
+    background-color: goldenrod;
+    background-color: antiquewhite;color: black;
+}
+        
+
+
+*{
+text-decoration: none;
+padding: .5rem 1rem;
+box-sizing:border-box ;
+}
+
+
+body{
+    background-color: black;
+    color: rgb(230, 183, 183);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+ul {
+    display: flex;
+    gap: 2rem;
+}
+
+ul li {
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+a:hover{
+color: red;
+}
+

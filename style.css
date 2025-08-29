@@ -1,0 +1,163 @@
+*{
+color: #fff;
+text-decoration: none;
+}
+
+
+body{
+    background-color: black;
+    color: #fff;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.btn{
+color: red;
+background-color: #fff;
+padding:  .5rem 1rem;
+border-radius: 30px;
+border: ;
+}
+.btn:hover{
+color: #fff;
+background-color: red;
+}
+
+ nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0, 0.5);
+    backdrop-filter: blur(10px);
+}
+ul {
+    display: flex;
+    gap: 2rem;
+}
+
+ul li {
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+a:hover{
+color: red;
+}
+main{
+    min-height: 100vh;
+    text-align: center;
+
+    display: flex ;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(rgba(0,0,0.7),rgba(0,0,0,0.3)), url("./background-image.jpg");
+}
+main h1 {
+    margin: 0;
+    font-size: 3rem;
+}
+main p{
+    width: 50%;
+    font-size: 1.3rem;
+}
+   
+#movie_showroom{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    padding: 1rem;
+}
+
+.card{
+    display: flex;
+    justify-content: center;
+align-items: center;
+flex-direction: column;
+
+background-color: #fff;
+border: 1px solid black;
+color: #fff;
+padding: 1rem;
+min-width: 350px;
+min-height: 100px;
+border-radius: 20px;
+object-fit: cover;
+}
+
+.card_image{
+border-radius: 20px;
+object-fit: cover;
+}
+
+.card_details h2{
+    color:black ;
+    text-align: center;
+    font-size: 1.5rem;
+    margin-top: -10px;
+}
+
+.card_details p{
+    color:black ;
+    text-align: center;
+    font-size: 1.5rem;
+    margin-top: -10px;
+}
+
+.card_actions{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card_watchlist{
+background:red;
+color:white;
+
+padding: 1rem 2rem;
+border-radius: 30px;
+}
+
+.card_watchlist:hover{
+    color: #fff;
+    background-color: #000;
+}
+
+.card_favorite{
+    border:1px solid black;
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card_favorite:hover{
+background-color: red;
+border: none;
+}
+#cinema{
+    background-color: red;
+    margin: 0 auto;
+    width: 100%;
+}
+
+@media screen and (max-width:600px) {
+    #movie_showroom{
+        background-color: red;
+    }
+    nav>ul {
+        display: none;
+    }
+}
